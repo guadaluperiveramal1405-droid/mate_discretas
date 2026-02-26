@@ -1,0 +1,8 @@
+def decimal_a_binario(numero: int) -> str:
+    return bin(numero)[2:]  # quitamos el prefijo "0b"
+
+
+numero = int(input("Ingresa un número decimal: "))
+resultado = decimal_a_binario(numero)
+
+print(f"El número en binario es: {resultado}")
