@@ -1,0 +1,8 @@
+#tablas de verdad de compuertas logicas AND, OR Y NOT
+def AND(a,b):
+  return int(a and b)
+print("tabla de verdad AND")
+print("A B | A AND B")
+for A in [0,1]:
+   for b in [0,1]:
+      print(A,b, "|", AND(A,b))
